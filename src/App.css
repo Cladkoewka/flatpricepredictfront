@@ -1,0 +1,106 @@
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: #e0f7fa;
+  margin: 0;
+  padding: 0;
+}
+
+.container {
+  max-width: 700px;
+  margin: 50px auto;
+  padding: 30px;
+  background: #ffffff;
+  border-radius: 15px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+
+h1 {
+  text-align: center;
+  color: #00796b;
+  margin-bottom: 30px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 20px;
+}
+
+label {
+  font-weight: bold;
+  margin-bottom: 5px;
+  color: #004d40;
+}
+
+.custom-input,
+.custom-select {
+  padding: 10px 15px;
+  border: 2px solid #00796b;
+  border-radius: 8px;
+  outline: none;
+  font-size: 16px;
+  transition: 0.2s all;
+}
+
+.custom-input:focus,
+.custom-select:focus {
+  border-color: #00bfa5;
+  box-shadow: 0 0 5px rgba(0, 191, 165, 0.5);
+}
+
+.btn {
+  width: 100%;
+  padding: 12px;
+  background: #00796b;
+  color: #fff;
+  font-size: 18px;
+  font-weight: bold;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.3s all;
+}
+
+.btn:hover {
+  background: #00bfa5;
+}
+
+.btn.loading {
+  position: relative;
+  color: transparent;
+}
+
+.btn.loading::after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 20px;
+  height: 20px;
+  margin: -10px 0 0 -10px;
+  border: 3px solid #fff;
+  border-top-color: transparent;
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
+.price {
+  text-align: center;
+  margin-top: 30px;
+  font-size: 28px;
+  color: #00796b;
+  font-weight: bold;
+}
+
+.custom-input.invalid {
+  border: 1px solid red;
+}
+.error {
+  color: red;
+  font-size: 0.85rem;
+  margin-top: 2px;
+}
